@@ -10,7 +10,7 @@
   "author": "RyannKim327",
   "license": "ISC",
   "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.18.2"
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
   }
 }
